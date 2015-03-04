@@ -10,6 +10,7 @@ All is not lost, though, as this project also contains `DefaultKatavorioHelper` 
 - [Drag and Drop Scope](#scope)
 - [Parent Constrain](#constrain)
 - [Grid Movement](#grid)
+- [AdHoc Grid Snap](#adhocgrid)
 - [Drag with a clone](#clone)
 - [Filtering by element](#filtering)
 - [Filter Exclude vs Include](#exlude)
@@ -120,9 +121,27 @@ To constrain the allowed placements of a draggable to a grid, provide a `grid` i
 ```javascript
 var k = new Katavorio({...options...});
 k.draggable(someElement, {
-   grid:[50, 50]
+   grid:[30, 30]
 });
 ```
+
+<a id="adhocgrid"></a>
+##### AdHoc Grid Snap
+
+You can snap all draggables to a grid at any point in time by calling the `snapToGrid` method. If you provided a `grid` for each draggable then by default the values from that grid will be used; alternatively you can override the values and provide your own. Failing both of these cases, defaults of 50px in each axis will be used:
+
+Using the Katavorio instance configured above, this command will cause the elements to snap to a 30x30 grid:
+
+```javascript
+k.snapToGrid();
+```
+
+This will override the default grid and specify 10x10:
+
+```javascript
+k.snapToGrid(10, 10);
+```
+
 
 <a id="clone"></a>
 ##### Drag with a clone
