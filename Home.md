@@ -301,4 +301,3 @@ The contents of `params` are as follows:
 - **e** The associated MouseEvent
 - **el** The element that is being dragged.
 - **pos** [x,y] location of the element. Only supplied by the `drag` event.
-
