@@ -13,7 +13,7 @@ All is not lost, though, as this project also contains `DefaultKatavorioHelper` 
 - [AdHoc Grid Snap](#adhocgrid)
 - [Drag with a clone](#clone)
 - [Filtering by element](#filtering)
-- [Filter Exclude vs Include](#exlude)
+- [Filter Exclude vs Include](#exclude)
 - [Drag Handles](#handle)
 - [Right mouse button](#right)
 - [Consuming filtered events](#consume)
@@ -155,7 +155,7 @@ k.draggable(someElement, {
 });
 ```
 
-<a id="filtering"></a>
+<a name="filtering"></a>
 #### Filtering by element
 You can provide a `filter` parameter to the `draggable` method - a string selector defining an 
 element or set of elements from which dragging is not enabled:
