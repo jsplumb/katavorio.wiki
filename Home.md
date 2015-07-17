@@ -155,7 +155,7 @@ k.draggable(someElement, {
 });
 ```
 
-<a id="usage"></a>
+<a id="filtering"></a>
 #### Filtering by element
 You can provide a `filter` parameter to the `draggable` method - a string selector defining an 
 element or set of elements from which dragging is not enabled:
