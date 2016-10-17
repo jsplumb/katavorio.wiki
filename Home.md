@@ -256,7 +256,7 @@ This causes Katavorio to call `preventDefault()` and `stopPropagation()` on even
 <a id="zoom"></a>
 ### Zoom
 Katavorio takes zoom into account when dragging elements. This is not handled by attempting to infer what, if any, CSS3
-transform is affecting some dragged object. Rather you handle this manually be calling the `setZoom` method to tell Katavorio
+transform is affecting some dragged object. Rather, you handle this manually by calling the `setZoom` method to tell Katavorio
 that there is a scale transform in effect.
 
 `setZoom` takes decimal values where 1.0 means 100%. 
