@@ -317,7 +317,7 @@ katavorioInstance.droppable(someElement, {
 });
 ```
 
-This is only guaranteed to work, though, if some other `Drop` does not first claim the event. The order of the list of candidate droppables corresponds with the order in which the related elements were made droppable, so you can control it that way, if you're up for a bit of admin. Another thing you can do is to use the `rank` variable, to give Katavorio a hint on how to order the candidate droppables when a drop event occurs. Consider this HTML:
+This is only guaranteed to work, though, if some other `Drop` does not first claim the event. The order of the list of candidate droppables corresponds with the order in which the related elements were made droppable, so you can control it that way, if you're up for a bit of admin. Another thing you can do is to give Katavorio a hint on how to order the candidate droppables when a drop event occurs. Consider this HTML:
 
 ```xml
 <div id="parent">
@@ -326,7 +326,7 @@ This is only guaranteed to work, though, if some other `Drop` does not first cla
 </div>
 ```
 
-If a drop event occurs over the `#child` element, we always want the `#child` droppable to get the event, never the parent. But of course an event that occurs over the child also occurs over the parent. As mentioned above, we could control this by configuring the child as a droppable before the parent. But in the real world it isn't always possible to control things like that. So in this case (and showing `parent` being configured first), we could use `rank`:
+We're going to make both of these elements into droppables. If a drop event occurs over the `#child` element, we always want the `#child` droppable to get the event, never the parent. But of course an event that occurs over the child also occurs over the parent. As mentioned above, we could control this by configuring the child as a droppable before the parent. But in the real world it isn't always possible to control things like that. So in this case (and showing `parent` being configured first), we could use `rank`:
 
 ```javascript
 katavorioInstance.droppable(parent, {
@@ -346,4 +346,4 @@ katavorioInstance.droppable(child, {
 });
 ```
 
-With this arrangement you will ensure the `#child` element always overrides the `#parent` element when responding to a drop event over the child.
+With this arrangement you will ensure the `#child` element always overrides the `#parent` element when responding to a drop event over the child. The default value for `rank` is zero, and negative numbers are supported, so in this example we could have left `rank` off of the `#child` droppable and just set it to some negative value for the `#parent` droppable.
