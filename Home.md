@@ -177,7 +177,7 @@ Valid values for the `filter` argument are any valid CSS selectors.
 ##### Filter Exclude vs Include
 
 By default, Katavorio uses a supplied filter to _exclude_ elements from initiating a drag. However, there are limitations with CSS3 filters, for instance the `:not` selector only supports what are called "simple selectors",
-meaning they contain single term, such as `:not(.someClass)` or `:not(button)`. `:not(.someClass > div)`, though,
+meaning they contain a single term, such as `:not(.someClass)` or `:not(button)`. `:not(.someClass > div)`, though,
 contains more than one term and isn't supported.
 
 To cater for limitations such as this, you can set `filterExclude:false` on your `draggable` call, and then the supplied
