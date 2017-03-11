@@ -114,7 +114,7 @@ k.draggable(someElement, {
 });
 ```
 
-<a id="grid"></a>
+<a name="grid"></a>
 ##### Grid Movement
 
 To constrain the allowed placements of a draggable to a grid, provide a `grid` in the `draggable` call:
